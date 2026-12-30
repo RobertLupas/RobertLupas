@@ -2,7 +2,7 @@
 
 > Reach me on [LinkedIn](https://www.linkedin.com/in/robertlupas/) or at contact@robertlupas.com
 
-I'm a 17-year-old dev experimenting & building things from the ground up - from web apps to autonomous robots to embedded and IoT devices and more.
+I'm a 18-year-old dev experimenting & building things from the ground up - from web apps to autonomous robots to embedded and IoT devices and more.
 
 - Part of the programming dept. @ [PrimeTech Robotics](https://github.com/PrimeTech-Robotics) ([FTC](https://www.firstinspires.org/programs/ftc/) team)
 
